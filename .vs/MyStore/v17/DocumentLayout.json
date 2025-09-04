@@ -1,0 +1,169 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\andre\\OneDrive\\\u00C1rea de Trabalho\\Minha Lojinha\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/localhost/mystore/True/SqlTable/dbo.clients.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0670F1BD-F848-4304-85B2-8F390577EA4C}|MyStore\\MyStore.csproj|c:\\users\\andre\\onedrive\\\u00E1rea de trabalho\\minha lojinha\\mystore\\pages\\clients\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0670F1BD-F848-4304-85B2-8F390577EA4C}|MyStore\\MyStore.csproj|solutionrelative:mystore\\pages\\clients\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0670F1BD-F848-4304-85B2-8F390577EA4C}|MyStore\\MyStore.csproj|c:\\users\\andre\\onedrive\\\u00E1rea de trabalho\\minha lojinha\\mystore\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0670F1BD-F848-4304-85B2-8F390577EA4C}|MyStore\\MyStore.csproj|solutionrelative:mystore\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0670F1BD-F848-4304-85B2-8F390577EA4C}|MyStore\\MyStore.csproj|c:\\users\\andre\\onedrive\\\u00E1rea de trabalho\\minha lojinha\\mystore\\pages\\clients\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0670F1BD-F848-4304-85B2-8F390577EA4C}|MyStore\\MyStore.csproj|solutionrelative:mystore\\pages\\clients\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0670F1BD-F848-4304-85B2-8F390577EA4C}|MyStore\\MyStore.csproj|c:\\users\\andre\\onedrive\\\u00E1rea de trabalho\\minha lojinha\\mystore\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0670F1BD-F848-4304-85B2-8F390577EA4C}|MyStore\\MyStore.csproj|solutionrelative:mystore\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0670F1BD-F848-4304-85B2-8F390577EA4C}|MyStore\\MyStore.csproj|c:\\users\\andre\\onedrive\\\u00E1rea de trabalho\\minha lojinha\\mystore\\pages\\clients\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0670F1BD-F848-4304-85B2-8F390577EA4C}|MyStore\\MyStore.csproj|solutionrelative:mystore\\pages\\clients\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0670F1BD-F848-4304-85B2-8F390577EA4C}|MyStore\\MyStore.csproj|c:\\users\\andre\\onedrive\\\u00E1rea de trabalho\\minha lojinha\\mystore\\pages\\clients\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0670F1BD-F848-4304-85B2-8F390577EA4C}|MyStore\\MyStore.csproj|solutionrelative:mystore\\pages\\clients\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0670F1BD-F848-4304-85B2-8F390577EA4C}|MyStore\\MyStore.csproj|c:\\users\\andre\\onedrive\\\u00E1rea de trabalho\\minha lojinha\\mystore\\pages\\clients\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0670F1BD-F848-4304-85B2-8F390577EA4C}|MyStore\\MyStore.csproj|solutionrelative:mystore\\pages\\clients\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0670F1BD-F848-4304-85B2-8F390577EA4C}|MyStore\\MyStore.csproj|c:\\users\\andre\\onedrive\\\u00E1rea de trabalho\\minha lojinha\\mystore\\pages\\clients\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0670F1BD-F848-4304-85B2-8F390577EA4C}|MyStore\\MyStore.csproj|solutionrelative:mystore\\pages\\clients\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "dbo.clients [Dados]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/localhost/mystore/True/SqlTable/dbo.clients.sql",
+              "ToolTip": "dbo.clients [Dados]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-09-04T17:41:51.84Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\andre\\OneDrive\\\u00C1rea de Trabalho\\Minha Lojinha\\MyStore\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "MyStore\\Pages\\Index.cshtml",
+              "ToolTip": "C:\\Users\\andre\\OneDrive\\\u00C1rea de Trabalho\\Minha Lojinha\\MyStore\\Pages\\Index.cshtml",
+              "RelativeToolTip": "MyStore\\Pages\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-04T17:31:51.984Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\andre\\OneDrive\\\u00C1rea de Trabalho\\Minha Lojinha\\MyStore\\Pages\\Clients\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "MyStore\\Pages\\Clients\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\andre\\OneDrive\\\u00C1rea de Trabalho\\Minha Lojinha\\MyStore\\Pages\\Clients\\Index.cshtml.cs",
+              "RelativeToolTip": "MyStore\\Pages\\Clients\\Index.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T17:19:58.637Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\andre\\OneDrive\\\u00C1rea de Trabalho\\Minha Lojinha\\MyStore\\Pages\\Clients\\Delete.cshtml",
+              "RelativeDocumentMoniker": "MyStore\\Pages\\Clients\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\andre\\OneDrive\\\u00C1rea de Trabalho\\Minha Lojinha\\MyStore\\Pages\\Clients\\Delete.cshtml",
+              "RelativeToolTip": "MyStore\\Pages\\Clients\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-04T17:11:12.77Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Edit.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\andre\\OneDrive\\\u00C1rea de Trabalho\\Minha Lojinha\\MyStore\\Pages\\Clients\\Edit.cshtml.cs",
+              "RelativeDocumentMoniker": "MyStore\\Pages\\Clients\\Edit.cshtml.cs",
+              "ToolTip": "C:\\Users\\andre\\OneDrive\\\u00C1rea de Trabalho\\Minha Lojinha\\MyStore\\Pages\\Clients\\Edit.cshtml.cs",
+              "RelativeToolTip": "MyStore\\Pages\\Clients\\Edit.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T16:49:17.423Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\andre\\OneDrive\\\u00C1rea de Trabalho\\Minha Lojinha\\MyStore\\Pages\\Clients\\Edit.cshtml",
+              "RelativeDocumentMoniker": "MyStore\\Pages\\Clients\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\andre\\OneDrive\\\u00C1rea de Trabalho\\Minha Lojinha\\MyStore\\Pages\\Clients\\Edit.cshtml",
+              "RelativeToolTip": "MyStore\\Pages\\Clients\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAABjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-04T15:46:50.777Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Create.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\andre\\OneDrive\\\u00C1rea de Trabalho\\Minha Lojinha\\MyStore\\Pages\\Clients\\Create.cshtml.cs",
+              "RelativeDocumentMoniker": "MyStore\\Pages\\Clients\\Create.cshtml.cs",
+              "ToolTip": "C:\\Users\\andre\\OneDrive\\\u00C1rea de Trabalho\\Minha Lojinha\\MyStore\\Pages\\Clients\\Create.cshtml.cs",
+              "RelativeToolTip": "MyStore\\Pages\\Clients\\Create.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T14:55:41.988Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\andre\\OneDrive\\\u00C1rea de Trabalho\\Minha Lojinha\\MyStore\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "MyStore\\Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\andre\\OneDrive\\\u00C1rea de Trabalho\\Minha Lojinha\\MyStore\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "MyStore\\Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-04T14:36:13.066Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\andre\\OneDrive\\\u00C1rea de Trabalho\\Minha Lojinha\\MyStore\\Pages\\Clients\\Index.cshtml",
+              "RelativeDocumentMoniker": "MyStore\\Pages\\Clients\\Index.cshtml",
+              "ToolTip": "C:\\Users\\andre\\OneDrive\\\u00C1rea de Trabalho\\Minha Lojinha\\MyStore\\Pages\\Clients\\Index.cshtml",
+              "RelativeToolTip": "MyStore\\Pages\\Clients\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-04T13:54:01.517Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
